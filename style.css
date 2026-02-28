@@ -1,0 +1,119 @@
+body{
+background-color: rgb(175, 192, 212);
+text-align: center;
+margin: 50px;
+
+
+}
+h1{
+text-align: right;
+font-size: 50px;
+
+
+
+}
+.navbar{  
+text-align: left;
+font-size: 30px;
+background-color: chartreuse;
+padding: 20px;
+width: 400px;
+height: 80px;
+display: block;
+gap:calc(20px);
+margin: 20px;
+border-radius: 20px;
+}
+footer{
+background-color: brown;
+padding: 50px;
+border-radius: 20px;
+
+}
+.form{background-color: darkslateblue;
+
+
+
+
+}
+.Contact{
+background-color: rgb(172, 113, 91);
+padding: 50px;;
+color: rgb(35, 11, 167);
+border-radius: 20px;
+
+}
+.roma{
+background-color: khaki;
+padding: 50px;
+border: 2px solid rgb(250, 235, 235) ;
+display: block;
+text-decoration: none;
+margin: 50px;
+gap: calc(2px);
+border-radius: 20px;
+}
+.info{
+font-size: xx-large;
+
+
+}
+
+p{
+font-size: 20px;
+color: darkgreen;
+
+}
+.btn{
+
+
+
+background-color: darkslateblue;
+color: black;
+padding: 10px;
+border-radius: 20px;
+
+
+}
+.navbar:hover{
+font-size: 40px;
+display: flex;
+color: chocolate;
+}
+h3{
+font-size: 40px;
+
+}
+.image{
+font-weight: 20px;
+
+
+
+}
+.dopai{
+background-color: khaki;
+padding: 50px;
+border: 2px solid rgb(250, 235, 235) ;
+display: block;
+text-decoration: none;
+margin: 50px;
+gap: calc(2px);
+border-radius: 20px;
+
+
+
+}
+.popular{
+
+background-color: khaki;
+padding: 50px;
+border: 2px solid rgb(250, 235, 235) ;
+display: block;
+text-decoration: none;
+margin: 50px;
+gap: calc(2px);
+border-radius: 20px;
+
+
+
+}
